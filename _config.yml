@@ -5,7 +5,7 @@ name: "Qiang Xu"
 description: "Qiang Xu is a professor of physics at Jilin University developing efficient electronic-structure methods for large-scale condensed-matter simulations."
 url: "https://xqjlu.github.io"
 baseurl: ""
-repository: "xqjlu/xqjlu.gitlab.io"
+repository: "xqjlu/xqjlu.github.io"
 breadcrumbs: false
 words_per_minute: 160
 future: false
